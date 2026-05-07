@@ -1,0 +1,8 @@
+streamlit
+pandas
+numpy
+openpyxl
+pymupdf
+pdfplumber
+PyPDF2
+watchdog
